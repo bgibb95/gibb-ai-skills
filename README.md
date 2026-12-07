@@ -15,7 +15,15 @@ A public collection of reusable AI skills and shareable AI instruction files. Th
 
 ## Using a skill
 
-Each skill is a folder containing a `SKILL.md` file. To use one, copy its folder into the skills directory your AI tool reads (for example, `.claude/skills/` in a project or `~/.claude/skills/` globally for Claude Code). Check your tool's documentation for the exact location.
+The quickest way is the [`skills` CLI](https://github.com/vercel-labs/skills), which installs every skill for all your AI tools at once:
+
+```sh
+npx skills add bgibb95/gibb-ai-skills -g --skill '*'
+```
+
+Run the same command again (or `npx skills update -g`) to pick up new and changed skills.
+
+To copy one by hand instead: each skill is a folder containing a `SKILL.md` file. To use one, copy its folder into the skills directory your AI tool reads (for example, `.claude/skills/` in a project or `~/.claude/skills/` globally for Claude Code). Check your tool's documentation for the exact location.
 
 A skill's `description` frontmatter tells the agent when to load it, so keep the whole folder intact when copying.
 

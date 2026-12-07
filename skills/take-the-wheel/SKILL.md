@@ -1,6 +1,6 @@
 ---
 name: take-the-wheel
-description: Use only when the user says "take the wheel" or runs /take-the-wheel: own a Git change end to end (clarify, build, test, review, pull request).
+description: 'Use only when the user says "take the wheel" or runs /take-the-wheel: own a Git change end to end (clarify, build, test, review, pull request).'
 ---
 
 - For trivial changes, skip the clarifying questions and the review subagent.
